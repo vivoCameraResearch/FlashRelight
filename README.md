@@ -13,6 +13,8 @@
 </p>
 
 
+**[Watch the full demo (43 seconds)](docs/examples/flashrelight-full-demo.mp4)**
+
 **FlashRelight** relights portrait videos with an HDR environment map or transfers lighting from a reference video. Its first stage, **FlashDelight**, can also run on its own to suppress the original lighting.
 
 <p align="center"><img src="docs/assets/teaser.webp" width="594" alt="The same portrait with its original lighting (left), a moving HDR light (middle), and lighting from a reference video (right)."></p>
